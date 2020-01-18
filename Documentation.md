@@ -1,5 +1,8 @@
 Northwind
 
+Dokumentacja dostepna przez Swagger.
+localhost:8080/swagger/
+
 Użyte technologie:
 - Java 1.8
 - Spring Boot 2.2.0
