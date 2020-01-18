@@ -1,7 +1,8 @@
 Northwind
 
-Dokumentacja dostepna przez Swagger.
-localhost:8080/swagger/
+Dokumentacja dostepna przez Swagger
+
+http://localhost:8080/v2/api-docs
 
 Użyte technologie:
 - Java 1.8
